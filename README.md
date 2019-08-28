@@ -16,9 +16,9 @@ Install software
 
 ### Python 3.7 ###
 - Required
-- Script engine and useful modules  
-    http://conda.pydata.org/miniconda.html - !recommend!  
-    https://www.python.org/downloads/
+- Script engine and useful modules
+    - http://conda.pydata.org/miniconda.html - !recommend!  
+    - https://www.python.org/downloads/
 - Required modules: pandas, ruffus, SimpleITK, scipy, numpy, ipython, matplotlib
 - install_modules.sh or install_modules.cmd is available to install these modules using conda.
 
