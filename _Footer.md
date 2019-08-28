@@ -1,1 +1,1 @@
-radiomics-tools Wookjin Choi <wchoi1022@gmail.com>
+radiomics-tools by Wookjin Choi <wchoi1022@gmail.com>
