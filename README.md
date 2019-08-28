@@ -7,14 +7,16 @@ Image processing tools and ruffus based pipeline for radiomics feature analysis
 Super build
 --------------------------
 Just run super-build.sh
-
+``` bash
+./super-build.sh
+```
 
 Install software
 --------------------------
 
 ### Python 3.7 ###
 - Required
-- Script engine and useful modules  
+- Script engine and useful modules
     http://conda.pydata.org/miniconda.html - !recommend!  
     https://www.python.org/downloads/
 - Required modules: pandas, ruffus, SimpleITK, scipy, numpy, ipython, matplotlib
@@ -22,9 +24,8 @@ Install software
 
 
 ### Slicer 4.10 ###
-- Recommended  
+- Recommended
 - Image viewer, contour editor, simple image processing tool  
-
   http://download.slicer.org/
 
 
@@ -32,7 +33,6 @@ Install software
 - gcc or visual studio
 - cmake
 - ITK 4.13.2
-
 ``` bash
 ./build.sh
 ```
