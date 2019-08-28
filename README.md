@@ -1,3 +1,5 @@
+This readme contains how to build and use radiomics-tools.
+
 Super build
 --------------------------
 Just run super-build.sh
